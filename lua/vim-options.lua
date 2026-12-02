@@ -23,6 +23,12 @@ vim.o.termguicolors = true
 
 vim.o.signcolumn = "yes"
 
+local sysname = vim.uv.os_uname().sysname
+
+if sysname == "Windows" then
+    vim.env.PATH = [[C:\ProgramFiles\dotnet\sdk]] .. vim.env.PATH
+end
+
 -- General keymaps
 vim.keymap.set("n", "<left>", '<cmd>echo "Use h to move!!"<CR>')
 vim.keymap.set("n", "<right>", '<cmd>echo "Use l to move!!"<CR>')

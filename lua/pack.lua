@@ -33,6 +33,7 @@ vim.pack.add({
     { src = "https://github.com/nvimtools/none-ls-extras.nvim" },
     { src = "https://github.com/mason-org/mason.nvim" },
     { src = "https://github.com/mason-org/mason-lspconfig.nvim" },
+    { src = "https://github.com/seblyng/roslyn.nvim" },
 
     -- filetree
     {

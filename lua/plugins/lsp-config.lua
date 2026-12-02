@@ -1,4 +1,10 @@
-require("mason").setup()
+require("mason").setup({
+    registries = {
+        "github:mason-org/mason-registry",
+        "github:Crashdummyy/mason-registry",
+    },
+})
+
 require("mason-lspconfig").setup({
     ensure_installed = {
         "lua_ls",
@@ -6,7 +12,7 @@ require("mason-lspconfig").setup({
         "clangd",
         "html",
         "cssls",
-        "omnisharp",
+        "stylua",
     },
 })
 local capabilities = require("cmp_nvim_lsp").default_capabilities()
@@ -16,11 +22,11 @@ local servers = {
     "clangd",
     "html",
     "cssls",
-    "omnisharp",
+    "roslyn",
     "gdtoolkit",
     "stylua",
     "prettierd",
-    "csharpier",
+    "clang-format",
 }
 for _, lsp in ipairs(servers) do
     vim.lsp.config(lsp, { capabilities = capabilities })
