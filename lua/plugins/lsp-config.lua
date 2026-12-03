@@ -26,7 +26,6 @@ local servers = {
     "gdtoolkit",
     "stylua",
     "prettierd",
-    "clang-format",
 }
 for _, lsp in ipairs(servers) do
     vim.lsp.config(lsp, { capabilities = capabilities })
